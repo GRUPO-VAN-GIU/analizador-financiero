@@ -1,0 +1,54 @@
+descriptivo_media,descriptivo_mediana,descriptivo_varianza,descriptivo_desviacion_estandar,descriptivo_coeficiente_variacion,descriptivo_minimo,descriptivo_maximo,descriptivo_rango,descriptivo_cuenta,descriptivo_percentil_5,descriptivo_percentil_95,descriptivo_q25,descriptivo_q50,descriptivo_q75,metricas_financieras_volatilidad_diaria,metricas_financieras_retorno_anualizado,metricas_financieras_volatilidad_anualizada,metricas_financieras_ratio_sharpe,metricas_financieras_max_drawdown,metricas_financieras_var_5_percentil,metricas_financieras_ratio_sortino,metricas_financieras_skewness_retornos,metricas_financieras_kurtosis_retornos,forma_asimetria,forma_curtosis_excesiva,forma_curtosis_absoluta,forma_z_scores,outliers_zscore_indices,outliers_zscore_cantidad,outliers_zscore_flags_booleanos,outliers_zscore_z_scores,outliers_iqr_indices,outliers_iqr_cantidad,outliers_iqr_flags_booleanos,outliers_iqr_limites,confianza_media,confianza_error_estandar,confianza_limite_inferior,confianza_limite_superior,confianza_nivel_confianza,confianza_t_valor,normalidad_shapiro_estadistico,normalidad_shapiro_p_valor,normalidad_shapiro_rechaza_normalidad,normalidad_kolmogorov_smirnov_estadistico,normalidad_kolmogorov_smirnov_p_valor,normalidad_kolmogorov_smirnov_rechaza_normalidad,normalidad_jarque_bera_estadistico,normalidad_jarque_bera_p_valor,normalidad_jarque_bera_rechaza_normalidad,normalidad_anderson_darling_estadistico,normalidad_anderson_darling_valores_criticos,normalidad_anderson_darling_significancias
+0.0012810664692043342,0.0016561371030537897,0.00038413382810941523,0.019599332338358245,15.299231390024064,-0.09509402766603703,0.10224344283192899,0.19733747049796602,1254,-0.029426119083084804,0.03125230903669702,-0.009284551161433868,0.0016561371030537897,0.011516820663877103,0.019591516053964305,0.3228287502394922,0.3110056757131142,1.0380156230244626,-0.44320060643259396,-0.029426119083084804,1.5276479193801922,0.09309324698679942,3.156056713684338,0.09309324698679942,3.156056713684338,6.156056713684338,"Date
+2021-01-19 00:00:00-05:00    1.613599
+2021-01-20 00:00:00-05:00    2.668064
+2021-01-21 00:00:00-05:00    0.045365
+2021-01-22 00:00:00-05:00    0.162371
+2021-01-25 00:00:00-05:00   -0.018991
+                               ...   
+2026-01-08 00:00:00-05:00    0.482920
+2026-01-09 00:00:00-05:00    0.425356
+2026-01-12 00:00:00-05:00    0.445523
+2026-01-13 00:00:00-05:00    0.566536
+2026-01-14 00:00:00-05:00   -0.085106
+Name: Close, Length: 1254, dtype: float64","[  11  263  383  416  447  458  471  514  518  697  763  823 1017 1061
+ 1080 1161 1219]",17,"Date
+2021-01-19 00:00:00-05:00    False
+2021-01-20 00:00:00-05:00    False
+2021-01-21 00:00:00-05:00    False
+2021-01-22 00:00:00-05:00    False
+2021-01-25 00:00:00-05:00    False
+                             ...  
+2026-01-08 00:00:00-05:00    False
+2026-01-09 00:00:00-05:00    False
+2026-01-12 00:00:00-05:00    False
+2026-01-13 00:00:00-05:00    False
+2026-01-14 00:00:00-05:00    False
+Name: Close, Length: 1254, dtype: bool","Date
+2021-01-19 00:00:00-05:00    1.613599
+2021-01-20 00:00:00-05:00    2.668064
+2021-01-21 00:00:00-05:00    0.045365
+2021-01-22 00:00:00-05:00    0.162371
+2021-01-25 00:00:00-05:00    0.018991
+                               ...   
+2026-01-08 00:00:00-05:00    0.482920
+2026-01-09 00:00:00-05:00    0.425356
+2026-01-12 00:00:00-05:00    0.445523
+2026-01-13 00:00:00-05:00    0.566536
+2026-01-14 00:00:00-05:00    0.085106
+Name: Close, Length: 1254, dtype: float64","[   1    6   11   33  196  244  263  285  287  318  327  340  353  361
+  377  380  383  405  416  447  449  451  453  458  471  482  505  514
+  517  518  519  543  582  624  633  697  727  763  780  795  823  883
+  891  968  980  981 1010 1017 1039 1053 1061 1080 1161 1169 1219]",55,"Date
+2021-01-19 00:00:00-05:00    False
+2021-01-20 00:00:00-05:00     True
+2021-01-21 00:00:00-05:00    False
+2021-01-22 00:00:00-05:00    False
+2021-01-25 00:00:00-05:00    False
+                             ...  
+2026-01-08 00:00:00-05:00    False
+2026-01-09 00:00:00-05:00    False
+2026-01-12 00:00:00-05:00    False
+2026-01-13 00:00:00-05:00    False
+2026-01-14 00:00:00-05:00    False
+Name: Close, Length: 1254, dtype: bool","{'inferior': np.float64(-0.040486608899400325), 'superior': np.float64(0.04271887840184356)}",0.0012810664692043342,0.0005534679906500238,0.0001952402791384482,0.0023668926592702202,0.95,1.9618590567281606,0.9643665721788384,5.510202718628372e-17,True,0.05763930195338107,0.00046091335806795064,True,522.257528155201,3.919391937245424e-114,True,8.238653720665752,[0.561 0.631 0.752 0.872 1.034],[15.  10.   5.   2.5  1. ]
